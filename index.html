@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Prototype</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316423c'/%3E%3Cpath d='M7 21h18M10 21v-3a6 6 0 0 1 12 0v3' stroke='%23f2b33d' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-action="skip">Skip to content</a>
+<div id="shade" data-action="close-menu"></div>
+<aside id="sidebar" aria-label="Main menu"></aside>
+<div id="page">
+  <header id="topbar"></header>
+  <main id="main" tabindex="-1"></main>
+</div>
+<section id="tour" aria-label="Guided demo" hidden></section>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<noscript>This prototype needs JavaScript.</noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
